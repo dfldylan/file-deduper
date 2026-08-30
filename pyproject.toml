@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "file-deduper"
+version = "0.1.0"
+description = "Find files duplicated between folders, create reports, and optionally remove safe duplicates."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["openpyxl>=3.1,<4"]
+license = {text = "MIT"}
+authors = [{name = "Dylan"}]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+]
+
+[project.scripts]
+file-deduper = "file_deduper.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
